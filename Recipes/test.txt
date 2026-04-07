@@ -1,5 +1,5 @@
-meat 5
-bread 1
-eggs 4
-soda 1.5
-cheese 7
+meat 5 10
+bread 1 2
+eggs 4 12
+soda 1.5 3
+cheese 7 2

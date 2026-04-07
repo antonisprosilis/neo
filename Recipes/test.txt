@@ -1,4 +1,4 @@
-meat 
-bread 
-eggs
-soda
+meat 5
+bread 1
+eggs 4
+soda 1.5
